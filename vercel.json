@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://ofertok.cl/$1",
+      "permanent": true
+    }
+  ]
+}
